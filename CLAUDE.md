@@ -1,0 +1,1 @@
+Dit is de Persoonlijk-laag van Jade. Lees eerst ik.md. Niets uit deze repo gaat naar HomeZero Context zonder dat Jade 'deel' zegt. Gedeelde context: HomeZeroTech/HomeZero-context (lees daar AGENTS.md).
