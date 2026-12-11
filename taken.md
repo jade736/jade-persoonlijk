@@ -3,3 +3,9 @@
 Eén taak per regel:
 `- [ ] taak [due:: JJJJ-MM-DD] [klant:: slug] [sinds:: JJJJ-MM-DD]`
 
+
+- [ ] Afspraak 16-12 rond 11:00 bij SI in Almere inplannen [due:: 2026-12-14] [klant:: si-isolatie] [sinds:: 2026-12-10]
+- [ ] Voorbeeld co-branded offerte via de MCP inrichten [due:: 2026-12-16] [klant:: si-isolatie] [sinds:: 2026-12-10]
+- [ ] Co-branded offertes en V1-leadflows thuisbatterij en isolatie klaarzetten [due:: 2026-12-16] [klant:: si-isolatie] [sinds:: 2026-12-10]
+- [ ] Foto's in de uitgebreide leadflow regelen [due:: 2026-12-17] [klant:: zeker-elektro] [sinds:: 2026-12-10]
+- [ ] Lopend lijstje AI-adviseur trainen op eerste supportvragen [due:: 2026-12-18] [klant:: zeker-elektro] [sinds:: 2026-12-10]
