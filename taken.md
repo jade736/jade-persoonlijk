@@ -9,3 +9,8 @@ Eén taak per regel:
 - [ ] Co-branded offertes en V1-leadflows thuisbatterij en isolatie klaarzetten [due:: 2026-12-16] [klant:: si-isolatie] [sinds:: 2026-12-10]
 - [ ] Foto's in de uitgebreide leadflow regelen [due:: 2026-12-17] [klant:: zeker-elektro] [sinds:: 2026-12-10]
 - [ ] Lopend lijstje AI-adviseur trainen op eerste supportvragen [due:: 2026-12-18] [klant:: zeker-elektro] [sinds:: 2026-12-10]
+- [ ] Backend: leads co-branded thuisbatterijflow naar Sunergy routeren [due:: 2026-12-18] [klant:: si-isolatie] [sinds:: 2026-12-16]
+- [ ] Widget voor de AI-adviseur klaarzetten [due:: 2026-12-18] [klant:: si-isolatie] [sinds:: 2026-12-16]
+- [ ] Bericht met benodigdheden en puntenlijst offertepilot naar Rover sturen [due:: 2026-12-18] [klant:: si-isolatie] [sinds:: 2026-12-16]
+- [ ] Meeting offertepilot begin nieuwjaar inplannen en klaarzetten [due:: 2027-01-08] [klant:: si-isolatie] [sinds:: 2026-12-16]
+- [ ] Peter van Slooten laten weten dat wijzigingen in zijn flow via HomeZero moeten [due:: 2026-12-18] [klant:: sunergy] [sinds:: 2026-12-16]
