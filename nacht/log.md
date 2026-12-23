@@ -2,6 +2,7 @@
 
 Eén regel per run: datum, status, geziene meeting-id's.
 
+- 2026-12-23 00:09Z | groen | geen nieuwe meetings sinds 2026-12-22 00:09Z
 - 2026-12-22 00:09Z | groen | 41ae15f1-9e86-4a51-8114-548c02c4cbf6 (verwerkt), 6d222d42-844c-4c02-a3cd-5593741d1667 (aangehouden), 5ab17f0f-f146-4b42-961f-a5f1619fb37e (aangehouden)
 - 2026-12-21 00:09Z | groen | geen nieuwe meetings sinds 2026-12-20 00:09Z
 - 2026-12-20 00:09Z | groen | geen nieuwe meetings sinds 2026-12-19 00:09Z
