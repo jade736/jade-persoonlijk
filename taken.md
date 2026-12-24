@@ -18,3 +18,8 @@ Eén taak per regel:
 - [ ] Vormgeving per leadflow doorvoeren na aanlevering lettertype, blauw vinkje en instructies [due:: 2027-01-05] [klant:: voltanxt] [sinds:: 2026-12-21]
 - [ ] Tekst in de bolletjes op productfoto's zetten na aanlevering teksten per flow [due:: 2027-01-05] [klant:: voltanxt] [sinds:: 2026-12-21]
 - [ ] Rob vragen naar status CW-6 en of de cv-flow kan worden afgerond [due:: 2026-12-21] [klant:: voltanxt] [sinds:: 2026-12-21]
+- [ ] Recap van de meeting van 23-12 sturen [due:: 2026-12-24] [klant:: tarnoc] [sinds:: 2026-12-23]
+- [ ] Zoeken hoe Pico booking en automations voor de afspraak Tarnoc kunnen ondersteunen [due:: 2027-01-31] [klant:: tarnoc] [sinds:: 2026-12-23]
+- [ ] Verder nadenken over de aanpak van de informatieve brochureflow [due:: 2027-01-06] [klant:: blauw-klimaat] [sinds:: 2026-12-23]
+- [ ] Gekozen Pico-flows technisch inrichten als testversie zodra de input binnen is [due:: 2027-01-13] [klant:: blauw-klimaat] [sinds:: 2026-12-23]
+- [ ] Duidelijkheid geven over de huiseigenaaromgeving en toepasbaarheid voor Blauw Klimaat [due:: 2027-01-06] [klant:: blauw-klimaat] [sinds:: 2026-12-23]
